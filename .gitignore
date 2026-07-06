@@ -1,0 +1,13 @@
+# Compiled binaries
+server
+client
+*.o
+*.out
+
+# Core dumps
+core
+core.*
+
+# Editor/OS cruft
+*.swp
+.DS_Store
